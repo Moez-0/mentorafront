@@ -1,0 +1,15 @@
+# Mentora Client
+
+MENTORA  FRONT END
+PFE PLATFORME EDUCATIVE V0
+MOEZ SOUIDI 
+CHAMS MHAMDI
+ABD-SLAM ZRAFI
+
+
+# SETUP
+	> npm install
+	> npm run dev
+
+
+"# mentorafront" 
